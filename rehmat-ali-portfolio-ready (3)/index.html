@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rehmat Ali — YouTube Thumbnail Designer &amp; Visual Creator</title>
+  <!-- SEO, Social Share Preview (Open Graph / Twitter) & Branded RA. Favicon -->
+  <meta name="description" content="Rehmat Ali — Delhi-based YouTube Thumbnail &amp; Graphic Designer. 200+ high-CTR thumbnails across 5+ YouTube channels, plus AI Videos, Creative Posts &amp; Print Design." />
+  <meta name="author" content="Rehmat Ali" />
+  <meta name="theme-color" content="#111319" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Rehmat Ali — YouTube Thumbnail &amp; Graphic Designer" />
+  <meta property="og:description" content="200+ high-CTR YouTube thumbnails for 5+ channels. Explore my 16:9 thumbnail vault, AI Videos, Creative Posts, Print Works &amp; direct Fiverr gig." />
+  <meta property="og:image" content="images/og-preview.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Rehmat Ali — YouTube Thumbnail &amp; Graphic Designer" />
+  <meta name="twitter:description" content="200+ high-CTR YouTube thumbnails across 5+ channels. Order directly on Fiverr or DM @rehmat_creatives." />
+  <meta name="twitter:image" content="images/og-preview.jpg" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23111319'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial,sans-serif' font-weight='800' font-size='26' fill='%23ffffff'%3ERA%3Ctspan fill='%231DBF73'%3E.%3C/tspan%3E%3C/text%3E%3C/svg%3E" />
+  <meta name="description" content="Rehmat Ali — 21-year-old Graphic Designer from Delhi with 3+ years experience, 200+ YouTube thumbnails across 5+ channels, AI Videos, Creative Posts &amp; Print Design." />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body class="bg-[#F7F8F9] text-[#111111] dark:bg-[#0D0E12] dark:text-[#F4F5F7] transition-colors duration-300">
+  <!-- Big 35% CTR Thumbnail Color Fill-Up 3D Preloader -->
+  <div id="studioPreloader" aria-hidden="true">
+    <div class="shutter-top"></div>
+    <div class="shutter-bottom"></div>
+
+    <div class="fill-stage">
+      <!-- Big 3D 16:9 Thumbnail Frame -->
+      <div class="fill-thumb-box">
+        <!-- Base Layer: Desaturated / Dimmed Thumbnail -->
+        <img src="images/thumb-mrbeast-ctr.jpg" alt="Loading Preview" class="fill-img-base" />
+
+        <!-- Top Layer: True Full-Color Thumbnail Filling Left -> Right -->
+        <div id="fillColorReveal" class="fill-color-layer">
+          <img src="images/thumb-mrbeast-ctr.jpg" alt="35% CTR Thumbnail" class="fill-img-color" />
+        </div>
+
+        <!-- Glowing Leading-Edge Scan Line -->
+        <div id="fillScanLine" class="fill-scan-line"></div>
+
+        <!-- Subtle Glass Border -->
+        <div class="fill-frame-ring"></div>
+      </div>
+
+      <!-- Minimal Bottom Brand + Live Percentage -->
+      <div class="fill-footer-bar">
+        <span class="font-display font-extrabold text-sm sm:text-base tracking-[0.16em] text-white">
+          REHMAT ALI<span class="text-[#1DBF73]">.</span>
+        </span>
+        <span id="fillPctText" class="font-mono text-sm sm:text-base font-bold text-[#86EFAC]">0%</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Creative Mouse Aura & Dual Studio Cursor (Desktop) -->
+  <div id="cursorAura" aria-hidden="true"></div>
+  <div id="studioCursorDot" aria-hidden="true"></div>
+  <div id="studioCursorRing" aria-hidden="true"><span id="studioCursorLabel"></span></div>
+
+  <div id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- FLOATING GLASS NAVBAR (No Logo Icon, Primary Instagram CTA + Redesigned Studio Menu) -->
+  <header class="sticky top-0 z-50 px-3 sm:px-6 pt-3 pb-2 pointer-events-none">
+    <div class="pointer-events-auto max-w-6xl mx-auto h-14 px-4 sm:px-5 rounded-full backdrop-blur-xl bg-white/85 dark:bg-[#141720]/85 border border-black/[0.07] dark:border-white/[0.09] shadow-sm shadow-black/[0.03] flex items-center justify-between gap-3">
+
+      <a href="#top" class="font-display font-extrabold text-[17px] sm:text-[18px] tracking-[-0.035em] text-[#111111] dark:text-white shrink-0 pl-1">
+        Rehmat Ali<span class="text-[#2563EB]">.</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-1 p-1 rounded-full bg-[#F3F4F6]/80 dark:bg-[#1C202B]/80 border border-black/[0.04] dark:border-white/[0.05]">
+        <a href="#work" class="px-4 py-1.5 rounded-full text-[13px] font-medium text-[#4B5058] dark:text-[#A9B0BE] hover:bg-white dark:hover:bg-[#111319] hover:text-[#111111] dark:hover:text-white transition-all">Selected Work</a>
+        <a href="#fiverr" class="px-4 py-1.5 rounded-full text-[13px] font-medium text-[#4B5058] dark:text-[#A9B0BE] hover:bg-white dark:hover:bg-[#111319] hover:text-[#111111] dark:hover:text-white transition-all">Fiverr</a>
+        <a href="#about" class="px-4 py-1.5 rounded-full text-[13px] font-medium text-[#4B5058] dark:text-[#A9B0BE] hover:bg-white dark:hover:bg-[#111319] hover:text-[#111111] dark:hover:text-white transition-all">About Me</a>
+        <a href="#reviews" class="px-4 py-1.5 rounded-full text-[13px] font-medium text-[#4B5058] dark:text-[#A9B0BE] hover:bg-white dark:hover:bg-[#111319] hover:text-[#111111] dark:hover:text-white transition-all">Testimonials</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <button id="themeToggle" type="button" aria-label="Toggle light and dark theme"
+          class="w-9 h-9 rounded-full bg-[#F3F4F6] dark:bg-[#1E222E] flex items-center justify-center text-[#111111] dark:text-[#F4F5F7] hover:scale-105 transition-transform">
+          <i data-lucide="moon" class="w-4 h-4 dark:hidden"></i>
+          <i data-lucide="sun" class="w-4 h-4 hidden dark:block"></i>
+        </button>
+
+        <a href="https://www.instagram.com/rehmat_creatives/"
+           target="_blank" rel="noopener noreferrer"
+           class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#111111] dark:bg-white text-white dark:text-[#111111] text-[13px] font-semibold hover:opacity-90 transition-opacity">
+          <i data-lucide="instagram" class="w-3.5 h-3.5 text-pink-400 dark:text-pink-600"></i>
+          <span>DM on Insta</span>
+        </a>
+
+        <button id="openDrawerBtn" type="button" aria-label="Open menu"
+          class="inline-flex items-center gap-2 h-9 px-3 sm:px-3.5 rounded-full bg-[#F3F4F6] dark:bg-[#1E222E] hover:bg-[#E7E9EE] dark:hover:bg-[#272C3B] text-[#111111] dark:text-white transition-colors">
+          <span class="hamburger-lines" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+          <span class="hidden lg:inline text-[12.5px] font-semibold">Menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- REDESIGNED INTERACTIVE STUDIO COMMAND DRAWER (Zero WhatsApp, Bento Style + Brief Composer + Fiverr Card) -->
+  <div id="sideDrawer" class="fixed inset-0 z-[90] hidden opacity-0" aria-hidden="true">
+    <div id="sideDrawerBackdrop" class="absolute inset-0 bg-[#F8F9FB]/96 dark:bg-[#0B0E14]/97 backdrop-blur-2xl"></div>
+
+    <div id="sideDrawerPanel" class="relative z-10 h-full max-w-7xl mx-auto px-5 sm:px-8 lg:px-10 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 overflow-hidden">
+
+      <!-- LEFT COLUMN: Clean Links + Direct Contact -->
+      <div id="drawerSplitLeft" class="drawer-split-left lg:col-span-6 h-full flex flex-col justify-between py-5 sm:py-7 overflow-y-auto no-scrollbar">
+
+        <!-- Top Bar -->
+        <div class="flex items-center justify-between gap-3 shrink-0">
+          <a href="#top" class="drawer-link font-display font-extrabold text-[19px] tracking-[-0.035em] text-[#111111] dark:text-white">
+            Rehmat Ali<span class="text-[#2563EB]">.</span>
+          </a>
+          <div class="flex items-center gap-2">
+            <button id="drawerThemeBtn" type="button" aria-label="Toggle theme"
+              class="w-9 h-9 rounded-full bg-black/[0.06] dark:bg-white/[0.08] flex items-center justify-center text-[#111111] dark:text-white hover:scale-105 transition">
+              <i data-lucide="moon" class="w-4 h-4 dark:hidden"></i>
+              <i data-lucide="sun" class="w-4 h-4 hidden dark:block"></i>
+            </button>
+            <button id="closeDrawerBtn" type="button" aria-label="Close menu"
+              class="inline-flex items-center gap-1.5 h-9 px-3.5 rounded-full bg-[#111111] dark:bg-white text-white dark:text-[#111111] text-xs font-bold hover:opacity-90 transition">
+              <span>Close</span>
+              <i data-lucide="x" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Mobile Horizontal Smooth Moving Thumbnail Strip (Visible only on Mobile/Tablet) -->
+        <div class="lg:hidden my-4 reel-viewport reel-mask-x overflow-hidden shrink-0">
+          <div id="reelTrackMobile" class="flex gap-2.5 w-max reel-track-left"></div>
+        </div>
+
+        <!-- Clean Oversized Navigation Links -->
+        <div class="my-auto py-2 sm:py-4 space-y-5">
+          <nav class="flex flex-col divide-y divide-black/[0.07] dark:divide-white/[0.08]">
+            <a href="#work" class="drawer-link reel-menu-link group py-3.5 sm:py-4 flex items-center justify-between text-[#111111] dark:text-white hover:text-[#2563EB] dark:hover:text-[#60A5FA]">
+              <div class="flex items-baseline gap-4">
+                <span class="font-mono text-xs text-[#8A909B]">01</span>
+                <span class="font-display font-extrabold text-2xl sm:text-4xl tracking-[-0.03em] group-hover:translate-x-1.5 transition-transform">Selected Work</span>
+              </div>
+              <i data-lucide="arrow-up-right" class="w-5 h-5 text-[#8A909B] group-hover:text-[#2563EB] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition"></i>
+            </a>
+
+            <a href="#fiverr" class="drawer-link reel-menu-link group py-3.5 sm:py-4 flex items-center justify-between text-[#111111] dark:text-white hover:text-[#1DBF73]">
+              <div class="flex items-baseline gap-4">
+                <span class="font-mono text-xs text-[#8A909B]">02</span>
+                <span class="font-display font-extrabold text-2xl sm:text-4xl tracking-[-0.03em] group-hover:translate-x-1.5 transition-transform">Fiverr Gig</span>
+              </div>
+              <i data-lucide="arrow-up-right" class="w-5 h-5 text-[#8A909B] group-hover:text-[#1DBF73] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition"></i>
+            </a>
+
+            <a href="#about" class="drawer-link reel-menu-link group py-3.5 sm:py-4 flex items-center justify-between text-[#111111] dark:text-white hover:text-[#2563EB] dark:hover:text-[#60A5FA]">
+              <div class="flex items-baseline gap-4">
+                <span class="font-mono text-xs text-[#8A909B]">03</span>
+                <span class="font-display font-extrabold text-2xl sm:text-4xl tracking-[-0.03em] group-hover:translate-x-1.5 transition-transform">About Me</span>
+              </div>
+              <i data-lucide="arrow-up-right" class="w-5 h-5 text-[#8A909B] group-hover:text-[#2563EB] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition"></i>
+            </a>
+
+            <a href="#reviews" class="drawer-link reel-menu-link group py-3.5 sm:py-4 flex items-center justify-between text-[#111111] dark:text-white hover:text-[#2563EB] dark:hover:text-[#60A5FA]">
+              <div class="flex items-baseline gap-4">
+                <span class="font-mono text-xs text-[#8A909B]">04</span>
+                <span class="font-display font-extrabold text-2xl sm:text-4xl tracking-[-0.03em] group-hover:translate-x-1.5 transition-transform">Testimonials</span>
+              </div>
+              <i data-lucide="arrow-up-right" class="w-5 h-5 text-[#8A909B] group-hover:text-[#2563EB] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition"></i>
+            </a>
+
+            <a href="#contact" class="drawer-link reel-menu-link group py-3.5 sm:py-4 flex items-center justify-between text-[#111111] dark:text-white hover:text-[#2563EB] dark:hover:text-[#60A5FA]">
+              <div class="flex items-baseline gap-4">
+                <span class="font-mono text-xs text-[#8A909B]">05</span>
+                <span class="font-display font-extrabold text-2xl sm:text-4xl tracking-[-0.03em] group-hover:translate-x-1.5 transition-transform">Contact</span>
+              </div>
+              <i data-lucide="arrow-up-right" class="w-5 h-5 text-[#8A909B] group-hover:text-[#2563EB] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition"></i>
+            </a>
+          </nav>
+
+          <!-- Clean 4-Category Quick Pills -->
+          <div class="flex flex-wrap gap-2 pt-1">
+            <button type="button" data-drawer-cat="thumbnail" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#2563EB] text-white hover:opacity-90 transition">Thumbnails</button>
+            <button type="button" data-drawer-cat="ai-videos" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-black/[0.06] dark:bg-white/[0.08] text-[#111111] dark:text-white hover:opacity-80 transition">AI Videos ↗</button>
+            <button type="button" data-drawer-cat="creative-post" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-black/[0.06] dark:bg-white/[0.08] text-[#111111] dark:text-white hover:opacity-80 transition">Creative Post ↗</button>
+            <button type="button" data-drawer-cat="print-based" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-black/[0.06] dark:bg-white/[0.08] text-[#111111] dark:text-white hover:opacity-80 transition">Print Based ↗</button>
+          </div>
+        </div>
+
+        <!-- Clean Direct Contact Footer (Zero WhatsApp) -->
+        <div class="pt-4 border-t border-black/[0.07] dark:border-white/[0.08] flex flex-wrap items-center gap-2 shrink-0">
+          <a href="https://www.fiverr.com/s/Dm5YQkV" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#1DBF73] hover:bg-[#19a865] text-[#071A10] text-xs font-display font-bold transition">
+            <span>Order on Fiverr</span>
+            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+          </a>
+          <a href="https://www.instagram.com/rehmat_creatives/" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-black/[0.06] dark:bg-white/[0.09] text-[#111111] dark:text-white text-xs font-semibold hover:opacity-80 transition">
+            <i data-lucide="instagram" class="w-3.5 h-3.5 text-pink-500"></i>
+            <span>@rehmat_creatives</span>
+          </a>
+          <a href="https://www.behance.net/armaninsta" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-black/[0.06] dark:bg-white/[0.09] text-[#111111] dark:text-white text-xs font-semibold hover:opacity-80 transition">
+            <span>Behance ↗</span>
+          </a>
+          <button id="drawerCopyEmailBtn" type="button"
+             class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-black/[0.06] dark:bg-white/[0.09] text-[#111111] dark:text-white text-xs font-semibold hover:opacity-80 transition">
+            <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+            <span>Email</span>
+          </button>
+        </div>
+
+      </div>
+
+      <!-- RIGHT COLUMN (Desktop): Dual-Column Infinite Vertical Scrolling Thumbnail Reel -->
+      <div id="drawerSplitRight" class="drawer-split-right hidden lg:grid lg:col-span-6 grid-cols-2 gap-4 h-screen py-2 reel-viewport reel-mask-y overflow-hidden select-none">
+        <div class="overflow-hidden h-full">
+          <div id="reelColUp" class="flex flex-col gap-4 reel-track-up"></div>
+        </div>
+        <div class="overflow-hidden h-full">
+          <div id="reelColDown" class="flex flex-col gap-4 reel-track-down"></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  
+  <section id="top" class="hero-canvas-bg relative pt-10 sm:pt-14 lg:pt-16 pb-16 sm:pb-24 overflow-hidden">
+    <div class="hero-3d-grid" aria-hidden="true"></div>
+    <canvas id="heroSparkCanvas" class="absolute inset-0 w-full h-full pointer-events-none opacity-75 dark:opacity-90" aria-hidden="true"></canvas>
+    <!-- Subtle Ambient Orbs -->
+    <div class="ambient-orb absolute -top-20 left-1/4 w-72 h-72 rounded-full bg-blue-400/10 dark:bg-blue-500/10 blur-3xl"></div>
+    <div class="ambient-orb absolute top-24 right-1/4 w-64 h-64 rounded-full bg-emerald-400/10 dark:bg-emerald-500/10 blur-3xl" style="animation-delay: -4s;"></div>
+
+    <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+
+      <h1 class="font-display font-semibold text-[34px] sm:text-5xl md:text-[60px] leading-[1.06] tracking-[-0.035em] text-[#111111] dark:text-white max-w-3xl mx-auto">
+        Thumbnails built to<br />stop the scroll.
+      </h1>
+
+      <div class="relative max-w-6xl mx-auto mt-10 sm:mt-14 mb-10 sm:mb-12">
+
+        <!-- Desktop Floating Speech-Bubble Pills -->
+        <div class="hidden md:inline-flex items-center gap-1.5 bubble-float-left speech-tail-left absolute -top-9 left-[12%] lg:left-[16%] z-30 px-4 py-1.5 rounded-full bg-[#2563EB] text-white text-[13px] font-semibold shadow-lg shadow-blue-500/25 select-none">
+          <span>200+ thumbnails</span>
+        </div>
+
+        <div class="hidden md:inline-flex items-center gap-1.5 bubble-float-right speech-tail-right absolute -top-8 right-[11%] lg:right-[15%] z-30 px-4 py-1.5 rounded-full bg-[#4BB37E] text-white text-[13px] font-semibold shadow-lg shadow-emerald-500/25 select-none">
+          <span>@rehmat_creatives · 5+ channels</span>
+        </div>
+
+        <!-- DESKTOP (md+): Fanned 16:9 YouTube Thumbnail Arc -->
+        <div id="heroDeckDesktop" class="hidden md:flex items-center justify-center py-5 px-2"></div>
+
+        <!-- MOBILE (<md): Rotated Interactive 16:9 Fanned Deck -->
+        <div class="md:hidden relative pt-8 pb-1">
+          <div class="inline-flex items-center gap-1 bubble-float-left speech-tail-left absolute top-0 left-3 z-40 px-3 py-1 rounded-full bg-[#2563EB] text-white text-[11px] font-semibold shadow-md shadow-blue-500/25 select-none">
+            <span>200+ thumbnails</span>
+          </div>
+          <div class="inline-flex items-center gap-1 bubble-float-right speech-tail-right absolute top-1 right-3 z-40 px-3 py-1 rounded-full bg-[#4BB37E] text-white text-[11px] font-semibold shadow-md shadow-emerald-500/25 select-none">
+            <span>5+ YT channels</span>
+          </div>
+
+          <div id="heroDeckMobile" class="relative h-[195px] sm:h-[225px] w-full max-w-[420px] mx-auto select-none"></div>
+
+          <div class="flex items-center justify-center gap-3 mt-2">
+            <button id="mobileFanPrev" type="button" aria-label="Previous hero thumbnail"
+              class="w-8 h-8 rounded-full bg-white dark:bg-[#191C26] border border-black/[0.08] dark:border-white/[0.1] flex items-center justify-center shadow-xs active:scale-95 transition-transform">
+              <i data-lucide="chevron-left" class="w-4 h-4"></i>
+            </button>
+            <div id="mobileFanDots" class="flex items-center gap-1.5"></div>
+            <button id="mobileFanNext" type="button" aria-label="Next hero thumbnail"
+              class="w-8 h-8 rounded-full bg-white dark:bg-[#191C26] border border-black/[0.08] dark:border-white/[0.1] flex items-center justify-center shadow-xs active:scale-95 transition-transform">
+              <i data-lucide="chevron-right" class="w-4 h-4"></i>
+            </button>
+          </div>
+          <p class="text-[11px] text-[#7A808C] dark:text-[#848B9A] mt-1.5">Tap or swipe thumbnails · tap front card to expand</p>
+        </div>
+      </div>
+
+      <p class="text-[14.5px] sm:text-[16px] leading-relaxed text-[#555A64] dark:text-[#A3A8B3] max-w-xl mx-auto px-2">
+        Hi, I'm <strong class="font-semibold text-[#111111] dark:text-white">Rehmat Ali</strong> — a 21-year-old graphic designer from Delhi with <strong class="font-semibold text-[#111111] dark:text-white">3+ years of experience</strong> crafting high-CTR YouTube thumbnails, AI videos, creative posts &amp; print design.
+      </p>
+
+      <!-- Dual Primary CTAs (Instagram DM + Explore Work) -->
+      <div class="mt-7 flex flex-col sm:flex-row items-center justify-center gap-3 px-2">
+        <a href="https://www.instagram.com/rehmat_creatives/"
+           target="_blank" rel="noopener noreferrer"
+           class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 py-3 rounded-full bg-[#111111] dark:bg-white text-white dark:text-[#111111] text-[14px] font-semibold shadow-md hover:scale-[1.03] active:scale-[0.98] transition-all">
+          <i data-lucide="instagram" class="w-4 h-4 text-pink-400 dark:text-pink-600"></i>
+          <span>DM @rehmat_creatives</span>
+        </a>
+
+        <a href="mailto:rehmatiics@gmail.com?subject=Thumbnail%20%2F%20Design%20Project%20Inquiry"
+           class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-[#ECEEF1] dark:bg-[#1B1E26] text-[#111111] dark:text-white text-[14px] font-medium hover:bg-[#E2E5EA] dark:hover:bg-[#242834] transition-colors">
+          <i data-lucide="mail" class="w-4 h-4 text-[#2563EB]"></i>
+          <span>Email Me</span>
+        </a>
+      </div>
+
+      <!-- Animated Count-Up Metrics (200+, 5+, 3+ Yrs) -->
+      <div class="mt-12 sm:mt-14 pt-7 border-t border-black/[0.06] dark:border-white/[0.07] max-w-2xl mx-auto grid grid-cols-3 gap-3 sm:gap-8">
+        <div>
+          <div class="font-display font-bold text-xl sm:text-3xl tracking-tight text-[#111111] dark:text-white">
+            <span class="count-up" data-target="200">200</span>+
+          </div>
+          <div class="text-[11px] sm:text-[13px] text-[#666A73] dark:text-[#9096A4] mt-0.5">Thumbnails Shipped</div>
+        </div>
+        <div>
+          <div class="font-display font-bold text-xl sm:text-3xl tracking-tight text-[#111111] dark:text-white">
+            <span class="count-up" data-target="5">5</span>+
+          </div>
+          <div class="text-[11px] sm:text-[13px] text-[#666A73] dark:text-[#9096A4] mt-0.5">YouTube Channels</div>
+        </div>
+        <div>
+          <div class="font-display font-bold text-xl sm:text-3xl tracking-tight text-[#111111] dark:text-white">
+            <span class="count-up" data-target="3">3</span>+ Yrs
+          </div>
+          <div class="text-[11px] sm:text-[13px] text-[#666A73] dark:text-[#9096A4] mt-0.5">Design Experience</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SELECTED WORK — 4 CATEGORIES -->
+    <!-- KINETIC CREATIVE CRAFT MARQUEE -->
+  <div class="kinetic-marquee-wrap overflow-hidden py-3.5 bg-[#111111] dark:bg-[#090B10] text-white border-y border-white/10 select-none">
+    <div class="kinetic-marquee-track items-center gap-8 text-[12px] sm:text-[13px] font-display font-bold tracking-[0.14em] uppercase">
+      <div class="flex items-center gap-8 pr-8">
+        <span class="text-white/95">High-CTR YouTube Thumbnails</span>
+        <span class="text-[#1DBF73]">✦</span>
+        <span class="text-white/80">200+ Thumbnails Crafted</span>
+        <span class="text-[#2563EB]">✦</span>
+        <span class="text-white/95">5+ Active YouTube Channels</span>
+        <span class="text-amber-400">✦</span>
+        <span class="text-white/80">Photoshop Visual Packaging</span>
+        <span class="text-[#1DBF73]">✦</span>
+        <span class="text-white/95">AI Videos &amp; Creative Posts</span>
+        <span class="text-[#2563EB]">✦</span>
+      </div>
+      <div class="flex items-center gap-8 pr-8" aria-hidden="true">
+        <span class="text-white/95">High-CTR YouTube Thumbnails</span>
+        <span class="text-[#1DBF73]">✦</span>
+        <span class="text-white/80">200+ Thumbnails Crafted</span>
+        <span class="text-[#2563EB]">✦</span>
+        <span class="text-white/95">5+ Active YouTube Channels</span>
+        <span class="text-amber-400">✦</span>
+        <span class="text-white/80">Photoshop Visual Packaging</span>
+        <span class="text-[#1DBF73]">✦</span>
+        <span class="text-white/95">AI Videos &amp; Creative Posts</span>
+        <span class="text-[#2563EB]">✦</span>
+      </div>
+    </div>
+  </div>
+
+  <section id="work" class="py-16 sm:py-24 bg-white dark:bg-[#111319] border-t border-black/[0.05] dark:border-white/[0.06] section-3d-wrap">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8 reveal">
+        <div>
+          <span class="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-[#2563EB] dark:text-[#60A5FA] mb-1.5">
+            Selected Work
+          </span>
+          <h2 class="font-display font-bold text-2xl sm:text-4xl tracking-[-0.03em] text-[#111111] dark:text-white">
+            Explore by category.
+          </h2>
+        </div>
+
+        <div id="vaultStatusBadge" class="inline-flex items-center gap-2 self-start md:self-end px-3.5 py-2 rounded-full bg-[#F4F6F8] dark:bg-[#1A1D26] border border-black/[0.06] dark:border-white/[0.08] text-xs font-medium text-[#4B5058] dark:text-[#B0B6C4]">
+          <span class="w-2 h-2 rounded-full bg-[#4BB37E]"></span>
+          <span id="vaultCountText">Showing thumbnails</span>
+        </div>
+      </div>
+
+      <!-- 4-Category Bento Tab Switcher -->
+      <div id="categoryTabs" class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6 reveal" role="tablist" aria-label="Selected work categories"></div>
+
+      <!-- Thumbnail Vault Controls -->
+      <div id="thumbToolbar" class="p-3.5 rounded-2xl bg-[#F7F8FA] dark:bg-[#161922] border border-black/[0.06] dark:border-white/[0.07] mb-7 flex flex-col md:flex-row items-stretch md:items-center justify-between gap-3 reveal">
+        <div class="relative flex-1 max-w-sm">
+          <i data-lucide="search" class="w-4 h-4 text-[#7D8391] absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+          <input id="vaultSearch" type="text" placeholder="Search thumbnails by title or style..."
+            class="w-full pl-9 pr-3.5 py-2 rounded-xl bg-white dark:bg-[#111319] border border-black/[0.08] dark:border-white/[0.09] text-[13px] text-[#111111] dark:text-white placeholder:text-[#8A909E] focus:outline-none focus:ring-2 focus:ring-[#2563EB]/30" />
+        </div>
+
+        <div class="flex items-center justify-between md:justify-end gap-2">
+          <span class="text-[11.5px] font-medium text-[#7A808C] dark:text-[#8C93A3]">View:</span>
+          <div class="inline-flex p-1 rounded-xl bg-white dark:bg-[#111319] border border-black/[0.08] dark:border-white/[0.09]" role="group" aria-label="Grid density">
+            <button type="button" data-density="2" class="density-btn px-2.5 py-1 rounded-lg text-xs font-semibold transition-colors text-[#666A73] dark:text-[#9DA3B0]">Large</button>
+            <button type="button" data-density="3" class="density-btn px-2.5 py-1 rounded-lg text-xs font-semibold transition-colors bg-[#111111] text-white dark:bg-white dark:text-[#111111]">Standard</button>
+            <button type="button" data-density="4" class="density-btn px-2.5 py-1 rounded-lg text-xs font-semibold transition-colors text-[#666A73] dark:text-[#9DA3B0]">Wall 4x</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Thumbnail Vault Grid -->
+      <div id="portfolioGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5"></div>
+
+      <!-- External Behance Redirect Showcase Panel -->
+      <div id="externalShowcase" class="hidden"></div>
+
+      <!-- Empty Search State -->
+      <div id="emptyState" class="hidden py-14 text-center">
+        <p class="text-sm font-medium text-[#555A64] dark:text-[#9AA0AE]">No thumbnails match your search.</p>
+        <button id="resetFiltersBtn" type="button" class="mt-3 px-4 py-2 rounded-full bg-[#111111] dark:bg-white text-white dark:text-[#111111] text-xs font-semibold">Reset Search</button>
+      </div>
+
+      <!-- Progressive Load More Bar -->
+      <div id="paginationBar" class="mt-10 hidden flex-col items-center gap-3">
+        <div class="w-48 h-1.5 rounded-full bg-black/[0.07] dark:bg-white/[0.1] overflow-hidden">
+          <div id="vaultProgressFill" class="h-full bg-[#111111] dark:bg-white rounded-full transition-all duration-300" style="width: 100%;"></div>
+        </div>
+        <div class="flex flex-wrap items-center justify-center gap-2.5">
+          <button id="loadMoreBtn" type="button"
+            class="inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-[#111111] dark:bg-white text-white dark:text-[#111111] text-[13px] font-semibold hover:opacity-90 transition-opacity shadow-xs">
+            <span>Load More</span>
+            <i data-lucide="plus" class="w-3.5 h-3.5"></i>
+          </button>
+          <button id="showAllBtn" type="button"
+            class="px-5 py-2.5 rounded-full bg-[#F1F3F5] dark:bg-[#1B1E27] text-[#111111] dark:text-white text-[13px] font-medium hover:bg-[#E4E7EC] dark:hover:bg-[#252A38] transition-colors">
+            Show All
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- NEW DEDICATED FIVERR SECTION (Directly Below Thumbnail Showcase) -->
+  <section id="fiverr" class="py-12 sm:py-16 bg-white dark:bg-[#111319] section-3d-wrap">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+      <div id="fiverrCard" class="relative overflow-hidden rounded-[32px] bg-gradient-to-br from-[#081710] via-[#0D2318] to-[#081410] text-white p-6 sm:p-9 lg:p-11 border border-[#1DBF73]/25 shadow-2xl">
+        <div id="fiverrSpotlight" class="fiverr-stage-glow absolute inset-0 pointer-events-none transition-opacity duration-300"></div>
+        <div class="absolute -top-24 -right-20 w-72 h-72 rounded-full bg-[#1DBF73]/18 blur-3xl pointer-events-none"></div>
+
+        <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-10 items-center">
+
+          <!-- LEFT: Clean, Punchy Copy + Direct Fiverr CTA -->
+          <div class="lg:col-span-6 space-y-5">
+            <div class="inline-flex items-center gap-2">
+              <span class="px-3 py-1 rounded-full bg-[#1DBF73] text-[#071A10] font-display font-extrabold text-xs tracking-tight">fiverr.</span>
+              <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-[#86EFAC]">
+                <span class="w-1.5 h-1.5 rounded-full bg-[#1DBF73] animate-pulse"></span>
+                Official Direct Gig
+              </span>
+            </div>
+
+            <h2 class="font-display font-bold text-2xl sm:text-4xl tracking-[-0.03em] leading-[1.12] text-white">
+              Ready to turn scroll-bys into clicks?
+            </h2>
+
+            <p class="text-[14.5px] sm:text-[16px] leading-relaxed text-white/75 max-w-xl">
+              Order your custom high-CTR YouTube thumbnail directly on Fiverr — protected checkout, crisp Photoshop craft, and fast delivery for creators who want real views.
+            </p>
+
+            <div class="flex flex-wrap gap-2 pt-0.5">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/[0.08] border border-white/[0.08] text-white/90 text-xs font-medium">
+                <i data-lucide="shield-check" class="w-3.5 h-3.5 text-[#1DBF73]"></i>
+                Protected Checkout
+              </span>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/[0.08] border border-white/[0.08] text-white/90 text-xs font-medium">
+                <i data-lucide="zap" class="w-3.5 h-3.5 text-[#1DBF73]"></i>
+                Fast Delivery
+              </span>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/[0.08] border border-white/[0.08] text-white/90 text-xs font-medium">
+                <i data-lucide="sparkles" class="w-3.5 h-3.5 text-[#1DBF73]"></i>
+                100% Custom Photoshop
+              </span>
+            </div>
+
+            <div class="pt-1">
+              <a href="https://www.fiverr.com/s/Dm5YQkV" target="_blank" rel="noopener noreferrer"
+                 class="btn-shimmer magnetic-btn inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-full bg-[#1DBF73] hover:bg-[#19a865] text-[#071A10] font-display font-bold text-[15px] shadow-lg shadow-[#1DBF73]/25 hover:scale-[1.03] active:scale-[0.98] transition-all w-full sm:w-auto">
+                <span>Order My Fiverr Gig</span>
+                <i data-lucide="external-link" class="w-4 h-4"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- RIGHT: Auto-Changing 16:9 Thumbnail Showcase (Changes Every 2s with 3D Card Turn) -->
+          <div class="lg:col-span-6">
+            <div id="fiverrAutoBox" class="tilt-3d-card relative rounded-[24px] overflow-hidden aspect-video bg-black border border-white/15 shadow-2xl group">
+              <img id="fiverrAutoImg" src="images/thumb-cod.jpg" alt="Fiverr Gig Featured Thumbnail"
+                class="w-full h-full object-cover" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-transparent pointer-events-none"></div>
+
+              <div class="absolute top-3 left-3 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-black/60 backdrop-blur-md border border-white/15 text-[10.5px] font-semibold text-white/90">
+                <span class="w-1.5 h-1.5 rounded-full bg-[#1DBF73] animate-pulse"></span>
+                <span id="fiverrAutoStatus">Live Reel · 2s</span>
+              </div>
+
+              <div class="absolute bottom-3.5 left-4 right-4 flex items-end justify-between gap-3">
+                <div class="min-w-0">
+                  <div id="fiverrAutoMeta" class="text-[10.5px] font-semibold uppercase tracking-wider text-[#86EFAC]">Gaming · Featured</div>
+                  <div id="fiverrAutoTitle" class="font-display font-bold text-sm sm:text-base text-white truncate">Call of Duty: Modern Warfare</div>
+                </div>
+                <div id="fiverrAutoDots" class="flex items-center gap-1.5 shrink-0 pb-1"></div>
+              </div>
+
+              <div class="absolute bottom-0 left-0 right-0 h-1 bg-white/15 overflow-hidden">
+                <div id="fiverrProgressFill" class="h-full w-full bg-[#1DBF73] fiverr-progress-bar"></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT ME SECTION (Refined Avatar Framing + 5+ Channels + Stronger Bio) -->
+  <section id="about" class="py-16 sm:py-24 bg-[#F7F8F9] dark:bg-[#0D0E12] border-t border-black/[0.05] dark:border-white/[0.06] section-3d-wrap">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center reveal">
+
+        <!-- Left: Refined Editorial Avatar Profile Card -->
+        <div class="lg:col-span-4 flex justify-center lg:justify-start">
+          <div class="tilt-card w-full max-w-[330px] lg:max-w-[300px] p-5 rounded-[30px] bg-white dark:bg-[#151821] border border-black/[0.06] dark:border-white/[0.08] shadow-md shadow-black/[0.04]">
+            <!-- Refined Centered Circular/Squircle Portrait Frame -->
+            <div class="relative flex flex-col items-center pt-2 pb-4">
+              <div class="relative w-44 h-44 sm:w-48 sm:h-48 lg:w-44 lg:h-44 rounded-[36px] p-1.5 bg-gradient-to-tr from-[#2563EB] via-[#EF1919] to-[#F59E0B] shadow-lg">
+                <div class="w-full h-full rounded-[30px] overflow-hidden bg-[#EF1919] ring-4 ring-white dark:ring-[#151821]">
+                  <img src="images/rehmat-avatar.jpg"
+                       alt="Rehmat Ali — Graphic Designer &amp; Thumbnail Artist"
+                       class="w-full h-full object-cover object-center scale-[1.03] hover:scale-[1.08] transition-transform duration-500" />
+                </div>
+                <span class="absolute -bottom-2 left-1/2 -translate-x-1/2 whitespace-nowrap px-3 py-1 rounded-full bg-[#111111] dark:bg-white text-white dark:text-[#111111] text-[10.5px] font-bold shadow-md flex items-center gap-1.5">
+                  <span class="w-1.5 h-1.5 rounded-full bg-[#1DBF73] animate-pulse"></span>
+                  Delhi, India · 21
+                </span>
+              </div>
+            </div>
+
+            <div class="mt-3 grid grid-cols-2 gap-2.5">
+              <div class="p-3 rounded-2xl bg-[#F7F8FA] dark:bg-[#1A1E2A]">
+                <div class="text-[10.5px] text-[#7A808C]">Qualification</div>
+                <div class="font-display font-bold text-[12px] text-[#111111] dark:text-white mt-0.5 leading-snug">Adv. Diploma in Graphic Design</div>
+              </div>
+              <div class="p-3 rounded-2xl bg-[#F7F8FA] dark:bg-[#1A1E2A]">
+                <div class="text-[10.5px] text-[#7A808C]">Experience</div>
+                <div class="font-display font-bold text-[12px] text-[#111111] dark:text-white mt-0.5 leading-snug">200+ Thumbs · 5+ Channels</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Upgraded Stronger Story & Toolkit -->
+        <div class="lg:col-span-8">
+          <span class="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-[#4BB37E] mb-2">
+            About Me
+          </span>
+          <h2 class="font-display font-bold text-3xl sm:text-4xl tracking-[-0.03em] text-[#111111] dark:text-white leading-tight">
+            I'm Rehmat Ali — 21, Delhi-based designer behind 200+ viral-style thumbnails.
+          </h2>
+          <p class="mt-4 text-[15px] leading-relaxed text-[#555A64] dark:text-[#A3A8B3]">
+            Backed by an <strong class="font-semibold text-[#111111] dark:text-white">Advance Diploma in Graphic Designing</strong> and <strong class="font-semibold text-[#111111] dark:text-white">3+ years of real-world creator experience</strong>, I specialize in YouTube thumbnail psychology—combining cinematic lighting, sharp facial retouching, and clean visual hooks that win clicks in crowded feeds.
+          </p>
+          <p class="mt-3 text-[15px] leading-relaxed text-[#555A64] dark:text-[#A3A8B3]">
+            Having designed <strong class="font-semibold text-[#111111] dark:text-white">200+ thumbnails for 5+ YouTube channels</strong> (including Digital Pockets and RahulMindset), I also craft <strong class="font-semibold text-[#111111] dark:text-white">AI Videos, Creative Social Posts, and Print-Based designs</strong> like brochures and packaging for creators and brands worldwide.
+          </p>
+
+          <div class="mt-6">
+            <div class="text-[11.5px] font-semibold uppercase tracking-wider text-[#7A808C] mb-3">Creative Toolkit · 3D Stack</div>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+              <div class="toolkit-3d-badge p-3 rounded-2xl bg-white dark:bg-[#151821] border border-[#31A8FF]/25 shadow-sm flex items-center gap-2.5">
+                <span class="w-9 h-9 rounded-xl bg-[#001E36] text-[#31A8FF] border border-[#31A8FF]/40 font-display font-extrabold text-sm flex items-center justify-center shrink-0 shadow-inner">Ps</span>
+                <div class="min-w-0">
+                  <div class="font-display font-bold text-[12.5px] text-[#111111] dark:text-white truncate">Photoshop</div>
+                  <div class="text-[10px] text-[#7A808C] truncate">High-CTR Craft</div>
+                </div>
+              </div>
+
+              <div class="toolkit-3d-badge p-3 rounded-2xl bg-white dark:bg-[#151821] border border-[#FF9A00]/25 shadow-sm flex items-center gap-2.5">
+                <span class="w-9 h-9 rounded-xl bg-[#330000] text-[#FF9A00] border border-[#FF9A00]/40 font-display font-extrabold text-sm flex items-center justify-center shrink-0 shadow-inner">Ai</span>
+                <div class="min-w-0">
+                  <div class="font-display font-bold text-[12.5px] text-[#111111] dark:text-white truncate">Illustrator</div>
+                  <div class="text-[10px] text-[#7A808C] truncate">Print &amp; Vector</div>
+                </div>
+              </div>
+
+              <div class="toolkit-3d-badge p-3 rounded-2xl bg-white dark:bg-[#151821] border border-[#1DBF73]/25 shadow-sm flex items-center gap-2.5">
+                <span class="w-9 h-9 rounded-xl bg-[#0B2318] text-[#1DBF73] border border-[#1DBF73]/40 flex items-center justify-center shrink-0">
+                  <i data-lucide="sparkles" class="w-4 h-4"></i>
+                </span>
+                <div class="min-w-0">
+                  <div class="font-display font-bold text-[12.5px] text-[#111111] dark:text-white truncate">AI Video</div>
+                  <div class="text-[10px] text-[#7A808C] truncate">Visual Reels</div>
+                </div>
+              </div>
+
+              <div class="toolkit-3d-badge p-3 rounded-2xl bg-white dark:bg-[#151821] border border-rose-500/25 shadow-sm flex items-center gap-2.5">
+                <span class="w-9 h-9 rounded-xl bg-rose-500/15 text-rose-500 border border-rose-500/30 flex items-center justify-center shrink-0">
+                  <i data-lucide="flame" class="w-4 h-4"></i>
+                </span>
+                <div class="min-w-0">
+                  <div class="font-display font-bold text-[12.5px] text-[#111111] dark:text-white truncate">CTR Strategy</div>
+                  <div class="text-[10px] text-[#7A808C] truncate">Packaging</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-7 flex flex-wrap items-center gap-3">
+            <a href="https://www.instagram.com/rehmat_creatives/"
+               target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#111111] dark:bg-white text-white dark:text-[#111111] text-[13.5px] font-semibold hover:scale-[1.02] transition-all">
+              <i data-lucide="instagram" class="w-4 h-4 text-pink-400 dark:text-pink-600"></i>
+              <span>DM on Instagram</span>
+            </a>
+            <a href="https://www.behance.net/armaninsta" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-white dark:bg-[#151821] border border-black/[0.08] dark:border-white/[0.1] text-[13.5px] font-semibold hover:bg-[#ECEEF2] dark:hover:bg-[#1E222E] transition-colors">
+              <span>Behance Portfolio</span>
+              <i data-lucide="external-link" class="w-3.5 h-3.5 text-[#2563EB]"></i>
+            </a>
+            <button id="aboutOpenDrawerBtn" type="button"
+              class="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-white dark:bg-[#151821] border border-black/[0.08] dark:border-white/[0.1] text-[13.5px] font-semibold hover:bg-[#ECEEF2] dark:hover:bg-[#1E222E] transition-colors">
+              <i data-lucide="sparkles" class="w-4 h-4 text-[#4BB37E]"></i>
+              <span>Quick Pitch</span>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS (Digital Pockets, Arts Kaizen, RahulMindset) -->
+  <section id="reviews" class="py-16 sm:py-24 bg-white dark:bg-[#111319] border-t border-black/[0.05] dark:border-white/[0.06] section-3d-wrap">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-xl mx-auto mb-10 sm:mb-12 reveal">
+        <span class="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-[#2563EB] dark:text-[#60A5FA] mb-2">
+          Testimonials
+        </span>
+        <h2 class="font-display font-bold text-2xl sm:text-4xl tracking-[-0.03em] text-[#111111] dark:text-white">
+          Trusted &amp; recognized by creators.
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5 reveal">
+        <article class="p-6 sm:p-7 rounded-3xl bg-[#F8F9FA] dark:bg-[#171A24] border border-black/[0.06] dark:border-white/[0.07] hover:-translate-y-1.5 hover:shadow-lg transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-[#2563EB] text-white text-xs font-semibold mb-4">Digital Pockets</span>
+            <div class="flex items-center gap-1 text-amber-400 mb-3" aria-label="5 out of 5 stars">
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            </div>
+            <p class="text-[14px] leading-relaxed text-[#343841] dark:text-[#CBD0DC]">
+              "Rehmat nails the exact visual hook our videos need. Every thumbnail he designed for Digital Pockets had sharp hierarchy, clean storytelling, and immediately stood out in browse feeds."
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-black/[0.06] dark:border-white/[0.08]">
+            <div class="font-display font-semibold text-sm text-[#111111] dark:text-white">Digital Pockets</div>
+            <div class="text-xs text-[#666A73] dark:text-[#8E95A4]">YouTube Channel · Thumbnail Client</div>
+          </div>
+        </article>
+
+        <article class="p-6 sm:p-7 rounded-3xl bg-[#F8F9FA] dark:bg-[#171A24] border border-black/[0.06] dark:border-white/[0.07] hover:-translate-y-1.5 hover:shadow-lg transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-[#4BB37E] text-white text-xs font-semibold mb-4">Arts Kaizen</span>
+            <div class="flex items-center gap-1 text-amber-400 mb-3" aria-label="5 out of 5 stars">
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            </div>
+            <p class="text-[14px] leading-relaxed text-[#343841] dark:text-[#CBD0DC]">
+              "Checked out Rehmat's thumbnail work and his lighting, facial retouching, and composition are seriously next-level. He clearly understands what makes viewers stop scrolling and click."
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-black/[0.06] dark:border-white/[0.08]">
+            <div class="font-display font-semibold text-sm text-[#111111] dark:text-white">Arts Kaizen</div>
+            <div class="text-xs text-[#666A73] dark:text-[#8E95A4]">YouTuber · Creator Review</div>
+          </div>
+        </article>
+
+        <article class="p-6 sm:p-7 rounded-3xl bg-[#F8F9FA] dark:bg-[#171A24] border border-black/[0.06] dark:border-white/[0.07] hover:-translate-y-1.5 hover:shadow-lg transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-[#111111] dark:bg-white text-white dark:text-[#111111] text-xs font-semibold mb-4">RahulMindset</span>
+            <div class="flex items-center gap-1 text-amber-400 mb-3" aria-label="5 out of 5 stars">
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            </div>
+            <p class="text-[14px] leading-relaxed text-[#343841] dark:text-[#CBD0DC]">
+              "Super reliable, fast turnaround, and bold emotions that match our podcast &amp; mindset episodes perfectly. Working with Rehmat leveled up our channel's overall look and click-through rate."
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-black/[0.06] dark:border-white/[0.08]">
+            <div class="font-display font-semibold text-sm text-[#111111] dark:text-white">RahulMindset</div>
+            <div class="text-xs text-[#666A73] dark:text-[#8E95A4]">YouTube Channel · Thumbnail Client</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT FOOTER (Instagram DM Primary + Email + Fiverr — Zero WhatsApp) -->
+  <footer id="contact" class="py-14 sm:py-20 bg-[#F7F8F9] dark:bg-[#0D0E12] border-t border-black/[0.05] dark:border-white/[0.06] section-3d-wrap">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center reveal">
+      <div class="p-7 sm:p-12 rounded-[28px] bg-white dark:bg-[#151821] border border-black/[0.06] dark:border-white/[0.08] shadow-sm">
+        <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#4BB37E]/15 text-[#2D8659] dark:text-[#6EE7B7] text-xs font-semibold mb-4">
+          <span class="w-2 h-2 rounded-full bg-[#4BB37E] animate-pulse"></span>
+          Available for YouTube Channels &amp; Brands
+        </span>
+        <h2 class="font-display font-bold text-2xl sm:text-4xl tracking-[-0.03em] text-[#111111] dark:text-white">
+          Ready for your next high-CTR thumbnail?
+        </h2>
+        <p class="mt-2.5 text-[14.5px] text-[#666A73] dark:text-[#9AA0AE] max-w-md mx-auto">
+          Reach out directly on Instagram DM, send an email, or place an instant order on Fiverr.
+        </p>
+
+        <div class="mt-7 flex flex-col sm:flex-row items-center justify-center gap-3">
+          <a href="https://www.instagram.com/rehmat_creatives/"
+             target="_blank" rel="noopener noreferrer"
+             class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-[#111111] dark:bg-white text-white dark:text-[#111111] text-[14px] font-semibold shadow-md hover:scale-[1.03] transition-transform">
+            <i data-lucide="instagram" class="w-4 h-4 text-pink-400 dark:text-pink-600"></i>
+            <span>DM @rehmat_creatives</span>
+          </a>
+
+          <a href="mailto:rehmatiics@gmail.com?subject=Project%20Inquiry%20-%20Rehmat%20Ali"
+             class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-[#F1F3F5] dark:bg-[#1E222E] text-[#111111] dark:text-white text-[14px] font-medium hover:bg-[#E4E7EC] dark:hover:bg-[#282D3C] transition-colors">
+            <i data-lucide="mail" class="w-4 h-4 text-[#2563EB]"></i>
+            <span>rehmatiics@gmail.com</span>
+          </a>
+
+          <button id="copyEmailBtn" type="button"
+            class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-full bg-[#F1F3F5] dark:bg-[#1E222E] text-[#111111] dark:text-white text-[14px] font-medium hover:bg-[#E4E7EC] dark:hover:bg-[#282D3C] transition-colors">
+            <i data-lucide="copy" class="w-4 h-4"></i>
+            <span>Copy Email</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="mt-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[#7A808C] dark:text-[#7E8594]">
+        <div>© 2026 Rehmat Ali · Delhi, India</div>
+        <div class="flex flex-wrap items-center justify-center gap-5 font-medium">
+          <a href="https://www.instagram.com/rehmat_creatives/" target="_blank" rel="noopener noreferrer" class="hover:text-[#111111] dark:hover:text-white transition-colors">Instagram (@rehmat_creatives)</a>
+          <a href="https://www.behance.net/armaninsta" target="_blank" rel="noopener noreferrer" class="hover:text-[#111111] dark:hover:text-white transition-colors">Behance (@armaninsta)</a>
+          <a href="https://www.fiverr.com/s/Dm5YQkV" target="_blank" rel="noopener noreferrer" class="hover:text-[#1DBF73] transition-colors">Fiverr Gig</a>
+          <a href="mailto:rehmatiics@gmail.com" class="hover:text-[#111111] dark:hover:text-white transition-colors">rehmatiics@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div id="lightboxModal" class="fixed inset-0 z-[100] hidden items-center justify-center p-3 sm:p-6">
+    <div id="modalBackdrop" class="absolute inset-0 bg-black/80 backdrop-blur-sm"></div>
+
+    <div class="relative z-10 w-full max-w-4xl bg-white dark:bg-[#141720] rounded-3xl overflow-hidden shadow-2xl border border-black/10 dark:border-white/10 max-h-[92vh] flex flex-col">
+      <div class="flex flex-wrap items-center justify-between gap-2 px-4 sm:px-6 py-3.5 border-b border-black/[0.06] dark:border-white/[0.08]">
+        <div class="flex items-center gap-2 min-w-0">
+          <span id="modalBadge" class="px-2.5 py-1 rounded-full bg-[#2563EB] text-white text-[11px] font-semibold shrink-0">Thumbnail</span>
+          <span id="modalCounter" class="text-xs font-semibold text-[#666A73] dark:text-[#9AA0AE] shrink-0">1 / 5</span>
+          <span id="modalChannel" class="text-xs text-[#666A73] dark:text-[#9AA0AE] truncate hidden sm:inline">YouTube Thumbnail</span>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <button id="ytPreviewToggle" type="button"
+            class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#F1F3F5] dark:bg-[#1E222E] text-xs font-semibold text-[#111111] dark:text-white hover:bg-[#E4E7EC] dark:hover:bg-[#2A2F40] transition-colors">
+            <i data-lucide="youtube" class="w-3.5 h-3.5 text-red-500"></i>
+            <span id="ytToggleLabel">YouTube Feed Preview</span>
+          </button>
+          <button id="closeModalBtn" type="button" aria-label="Close modal"
+            class="w-8 h-8 rounded-full bg-[#F1F3F5] dark:bg-[#1E222E] flex items-center justify-center text-[#111111] dark:text-white hover:opacity-80">
+            <i data-lucide="x" class="w-4 h-4"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="p-4 sm:p-6 bg-[#F7F8F9] dark:bg-[#0E1016] overflow-y-auto">
+        <div id="standardPreview" class="rounded-2xl overflow-hidden shadow-lg bg-black max-h-[56vh] mx-auto flex items-center justify-center">
+          <img id="modalImg" src="" alt="Selected thumbnail" class="w-full max-h-[56vh] object-contain" />
+        </div>
+
+        <div id="ytFeedPreview" class="hidden max-w-md mx-auto bg-white dark:bg-[#0F0F0F] rounded-2xl p-3.5 shadow-lg border border-black/[0.06] dark:border-white/[0.08]">
+          <div class="relative rounded-xl overflow-hidden aspect-video bg-black">
+            <img id="ytModalImg" src="" alt="YouTube feed thumbnail preview" class="w-full h-full object-cover" />
+            <span class="absolute bottom-2 right-2 px-1.5 py-0.5 rounded bg-black/85 text-white text-[11px] font-semibold">14:28</span>
+          </div>
+          <div class="flex gap-3 mt-3">
+            <div class="w-9 h-9 rounded-full bg-[#2563EB] text-white font-display font-bold text-xs flex items-center justify-center shrink-0">RA</div>
+            <div class="text-left min-w-0">
+              <div id="ytVideoTitle" class="font-semibold text-[14px] leading-snug text-[#0F0F0F] dark:text-white line-clamp-2">Thumbnail Title</div>
+              <div id="ytChannelMeta" class="text-xs text-[#606060] dark:text-[#AAAAAA] mt-1">Rehmat Ali · High-CTR Concept</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="px-4 sm:px-6 py-3.5 border-t border-black/[0.06] dark:border-white/[0.08] flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="min-w-0">
+          <h3 id="modalTitle" class="font-display font-bold text-base sm:text-lg text-[#111111] dark:text-white truncate">Thumbnail Title</h3>
+          <p id="modalDesc" class="text-xs sm:text-[13px] text-[#666A73] dark:text-[#9AA0AE] truncate">Details</p>
+        </div>
+
+        <div class="flex items-center justify-between sm:justify-end gap-2 shrink-0">
+          <div class="flex items-center gap-1.5">
+            <button id="prevModalBtn" type="button" aria-label="Previous item"
+              class="w-9 h-9 rounded-full bg-[#F1F3F5] dark:bg-[#1E222E] flex items-center justify-center hover:opacity-80">
+              <i data-lucide="chevron-left" class="w-4 h-4"></i>
+            </button>
+            <button id="nextModalBtn" type="button" aria-label="Next item"
+              class="w-9 h-9 rounded-full bg-[#F1F3F5] dark:bg-[#1E222E] flex items-center justify-center hover:opacity-80">
+              <i data-lucide="chevron-right" class="w-4 h-4"></i>
+            </button>
+          </div>
+          <a id="modalOrderBtn" href="https://www.fiverr.com/s/Dm5YQkV" target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#1DBF73] text-[#071A10] text-xs font-bold hover:opacity-90">
+            <span>Order on Fiverr</span>
+            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+    <!-- Standout Smart Floating Quick Hire Pill -->
+  <div id="quickHireDock" role="region" aria-label="Quick Hire">
+    <div class="quick-hire-shell flex items-center gap-2 sm:gap-3 p-2 pl-2.5 sm:pl-3 rounded-full bg-[#0D1018]/95 dark:bg-[#141926]/95 backdrop-blur-2xl border border-white/15 text-white">
+      <div class="hidden sm:flex items-center gap-2.5 pr-1">
+        <div class="relative shrink-0">
+          <img src="images/rehmat-avatar.jpg" alt="Rehmat Ali" class="w-9 h-9 rounded-full object-cover ring-2 ring-[#1DBF73]/60" />
+          <span class="absolute -bottom-0.5 -right-0.5 w-2.5 h-2.5 rounded-full bg-[#1DBF73] ring-2 ring-[#0D1018]"></span>
+        </div>
+        <div class="leading-tight">
+          <div class="font-display font-bold text-[12.5px] text-white whitespace-nowrap">Hire Rehmat</div>
+          <div class="text-[10px] text-[#86EFAC] font-medium whitespace-nowrap">Fast Delivery</div>
+        </div>
+      </div>
+
+      <a href="https://www.fiverr.com/s/Dm5YQkV" target="_blank" rel="noopener noreferrer"
+         class="btn-shimmer inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-[#1DBF73] hover:bg-[#19a865] text-[#071A10] font-display font-extrabold text-[13px] sm:text-[13.5px] shadow-lg shadow-[#1DBF73]/30 hover:scale-[1.03] active:scale-[0.98] transition-all whitespace-nowrap">
+        <span>Fiverr Gig</span>
+        <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+      </a>
+
+      <a href="https://www.instagram.com/rehmat_creatives/" target="_blank" rel="noopener noreferrer"
+         class="inline-flex items-center gap-1.5 px-4 sm:px-5 py-2.5 rounded-full bg-gradient-to-r from-fuchsia-600 via-rose-500 to-amber-500 hover:opacity-95 text-white font-display font-bold text-[13px] sm:text-[13.5px] shadow-md hover:scale-[1.03] active:scale-[0.98] transition-all whitespace-nowrap">
+        <i data-lucide="instagram" class="w-4 h-4"></i>
+        <span>Insta DM</span>
+      </a>
+
+      <a href="#top" aria-label="Back to top"
+         class="w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center shrink-0 hover:scale-105 transition">
+        <i data-lucide="arrow-up" class="w-4 h-4"></i>
+      </a>
+    </div>
+  </div>
+
+  <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-[110] pointer-events-none opacity-0 translate-y-3 transition-all duration-300 px-4 py-2.5 rounded-full bg-[#111111] dark:bg-white text-white dark:text-[#111111] text-xs font-semibold shadow-xl">
+    Copied to clipboard
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
